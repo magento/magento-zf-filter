@@ -49,7 +49,7 @@
         "vimeo/psalm": "^5.26.1"
     },
     "replace": {
-        "laminas/laminas-filter": "^2.42.1"
+        "laminas/laminas-filter": "2.42.1"
     },
     "conflict": {
         "laminas/laminas-validator": "<2.10.1",
