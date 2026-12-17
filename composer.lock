@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7331678c7eb5219d8918aead2395e944",
+    "content-hash": "758e7797fc0d1684df66d939ff6b69ef",
     "packages": [
         {
             "name": "laminas/laminas-servicemanager",
@@ -5035,5 +5035,5 @@
     "platform-overrides": {
         "php": "8.1.99"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }

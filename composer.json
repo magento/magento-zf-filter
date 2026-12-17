@@ -48,12 +48,13 @@
         "psr/http-factory": "^1.1.0",
         "vimeo/psalm": "^5.26.1"
     },
-    "replace": {
-        "laminas/laminas-filter": "2.42.1"
-    },
     "conflict": {
         "laminas/laminas-validator": "<2.10.1",
-        "zendframework/zend-filter": "*"
+        "zendframework/zend-filter": "*",
+        "laminas/laminas-filter": "*"
+    },
+    "provide": {
+        "laminas/laminas-filter": "2.42.1"
     },
     "suggest": {
         "laminas/laminas-crypt": "Laminas\\Crypt component, for encryption filters",
